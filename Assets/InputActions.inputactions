@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "InputActions",
+    "maps": [
+        {
+            "name": "Link",
+            "id": "867ea66f-e0f1-4594-9153-9a813d0fd0b1",
+            "actions": [
+                {
+                    "name": "Cut",
+                    "type": "Button",
+                    "id": "d27b8772-a6a3-456b-8a32-3a290b382afd",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "e692e3f2-5e2c-4b06-88fb-42936622a352",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Cut",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
